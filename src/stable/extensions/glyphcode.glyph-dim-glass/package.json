@@ -1,0 +1,30 @@
+{
+	"name": "glyph-dim-glass",
+	"displayName": "Dim Glass",
+	"description": "Dim, layered translucent dark theme for GlyphCode",
+	"publisher": "glyphcode",
+	"version": "0.1.0",
+	"license": "MIT",
+	"engines": {
+		"vscode": "^1.90.0"
+	},
+	"categories": [
+		"Themes"
+	],
+	"keywords": [
+		"theme",
+		"dark",
+		"glass",
+		"dim",
+		"translucent"
+	],
+	"contributes": {
+		"themes": [
+			{
+				"label": "Dim Glass",
+				"uiTheme": "vs-dark",
+				"path": "./themes/dim-glass.json"
+			}
+		]
+	}
+}

@@ -5,12 +5,12 @@
 # to run with Bash: "C:\Program Files\Git\bin\bash.exe" ./dev/build.sh
 ###
 
-export APP_NAME="VSCodium"
+export APP_NAME="GlyphCode"
 export ASSETS_REPOSITORY="VSCodium/vscodium"
-export BINARY_NAME="codium"
+export BINARY_NAME="glyph"
 export CI_BUILD="no"
-export GH_REPO_PATH="VSCodium/vscodium"
-export ORG_NAME="VSCodium"
+export GH_REPO_PATH="mnisperuza/Reef"
+export ORG_NAME="GlyphCode"
 export SHOULD_BUILD="yes"
 export SKIP_ASSETS="yes"
 export SKIP_BUILD="no"
